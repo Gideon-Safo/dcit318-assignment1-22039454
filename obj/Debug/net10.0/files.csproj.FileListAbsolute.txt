@@ -1,0 +1,14 @@
+/Users/gideonJNR/Downloads/files/bin/Debug/net10.0/files
+/Users/gideonJNR/Downloads/files/bin/Debug/net10.0/files.deps.json
+/Users/gideonJNR/Downloads/files/bin/Debug/net10.0/files.runtimeconfig.json
+/Users/gideonJNR/Downloads/files/bin/Debug/net10.0/files.dll
+/Users/gideonJNR/Downloads/files/bin/Debug/net10.0/files.pdb
+/Users/gideonJNR/Downloads/files/obj/Debug/net10.0/files.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gideonJNR/Downloads/files/obj/Debug/net10.0/files.AssemblyInfoInputs.cache
+/Users/gideonJNR/Downloads/files/obj/Debug/net10.0/files.AssemblyInfo.cs
+/Users/gideonJNR/Downloads/files/obj/Debug/net10.0/files.csproj.CoreCompileInputs.cache
+/Users/gideonJNR/Downloads/files/obj/Debug/net10.0/files.dll
+/Users/gideonJNR/Downloads/files/obj/Debug/net10.0/refint/files.dll
+/Users/gideonJNR/Downloads/files/obj/Debug/net10.0/files.pdb
+/Users/gideonJNR/Downloads/files/obj/Debug/net10.0/files.genruntimeconfig.cache
+/Users/gideonJNR/Downloads/files/obj/Debug/net10.0/ref/files.dll
